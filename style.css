@@ -1,0 +1,40 @@
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(13, 73, 129);
+    color: rgb(194, 174, 240);
+}
+
+h1{
+    color: rgb(214, 194, 240);
+    margin-bottom: 30px;
+}
+
+    #contador{
+        font-size: 4rem;
+        font-weight: bold;
+        margin-top: 20px;
+    }
+
+    button{
+        background-color: rgb(37, 35, 160);
+        color: beige;
+        border: none;
+        padding: 10px;
+        font-size: 1rem;
+        border-radius: 20px;
+        cursor: pointer;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    button:hover{
+background-color: rgb(34, 172, 165);
+box-shadow: 8px 8px 8px black ;
+    }
+
+    #diminuir{
+        margin-top: 10px;
+        padding: 10px;
+    }
